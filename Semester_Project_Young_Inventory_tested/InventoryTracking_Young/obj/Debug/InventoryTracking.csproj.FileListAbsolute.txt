@@ -1,0 +1,7 @@
+C:\Users\godzilla\Downloads\Semester_Project_Young_Inventory (1)\InventoryTracking_Young\bin\Debug\InventoryDatabase_Setup.sql
+C:\Users\godzilla\Downloads\Semester_Project_Young_Inventory (1)\InventoryTracking_Young\bin\Debug\InventoryTracking.exe
+C:\Users\godzilla\Downloads\Semester_Project_Young_Inventory (1)\InventoryTracking_Young\bin\Debug\InventoryTracking.pdb
+C:\Users\godzilla\Downloads\Semester_Project_Young_Inventory (1)\InventoryTracking_Young\obj\Debug\InventoryTracking.csproj.AssemblyReference.cache
+C:\Users\godzilla\Downloads\Semester_Project_Young_Inventory (1)\InventoryTracking_Young\obj\Debug\InventoryTracking.csproj.CoreCompileInputs.cache
+C:\Users\godzilla\Downloads\Semester_Project_Young_Inventory (1)\InventoryTracking_Young\obj\Debug\InventoryTracking.exe
+C:\Users\godzilla\Downloads\Semester_Project_Young_Inventory (1)\InventoryTracking_Young\obj\Debug\InventoryTracking.pdb
